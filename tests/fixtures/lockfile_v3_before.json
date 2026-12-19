@@ -1,0 +1,18 @@
+{
+  "name": "demo-app",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "demo-app",
+      "version": "1.0.0",
+      "dependencies": { "mypkg": "^2.0.0" }
+    },
+    "node_modules/mypkg": {
+      "version": "2.0.0",
+      "resolved": "https://registry.npmjs.org/mypkg/-/mypkg-2.0.0.tgz",
+      "integrity": "sha512-MYPKG200"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# lockfile-json-scanner has zero runtime dependencies, deliberately — same
+# design philosophy as the Node.js tool it's inspired by: nothing here to
+# get supply-chain attacked through. This file exists so tooling that
+# expects one doesn't choke; it's intentionally empty.

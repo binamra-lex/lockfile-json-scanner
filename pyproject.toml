@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lockfile-json-scanner"
+version = "0.1.0"
+description = "Zero-dependency Python CLI that scans npm package-lock.json for signs of supply-chain attacks"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+lockfile-json-scanner = "lockfile_json_scanner.cli:main"
+
+[tool.setuptools]
+packages = ["lockfile_json_scanner", "lockfile_json_scanner.parsers", "lockfile_json_scanner.analyzers"]

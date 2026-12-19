@@ -1,0 +1,31 @@
+{
+  "name": "demo-app",
+  "version": "1.0.0",
+  "lockfileVersion": 1,
+  "requires": true,
+  "dependencies": {
+    "lodash": {
+      "version": "4.17.21",
+      "resolved": "https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz",
+      "integrity": "sha512-REPUBLISHED999"
+    },
+    "express": {
+      "version": "4.18.2",
+      "resolved": "https://registry.npmjs.org/express/-/express-4.18.2.tgz",
+      "integrity": "sha512-EXPRESS456",
+      "requires": { "debug": "2.6.9" },
+      "dependencies": {
+        "debug": {
+          "version": "2.6.9",
+          "resolved": "https://registry.npmjs.org/debug/-/debug-2.6.9.tgz",
+          "integrity": "sha512-DEBUG789"
+        }
+      }
+    },
+    "lodahs": {
+      "version": "1.0.0",
+      "resolved": "https://registry.npmjs.org/lodahs/-/lodahs-1.0.0.tgz",
+      "integrity": "sha512-EVIL000"
+    }
+  }
+}
